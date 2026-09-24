@@ -1,0 +1,35 @@
+[gd_scene format=4 uid="uid://baswh2rh8bkxt"]
+
+[ext_resource type="Texture2D" uid="uid://bs7in0lhjrcr2" path="res://world/tileYellow_02.png" id="1_6xmxd"]
+[ext_resource type="PackedScene" uid="uid://dmm5hreia83re" path="res://player/player.tscn" id="2_tcf2h"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tcf2h"]
+texture = ExtResource("1_6xmxd")
+texture_region_size = Vector2i(64, 53)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -26.5, 32, -26.5, 32, 26.5, -32, 26.5)
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_w81ou"]
+tile_size = Vector2i(64, 53)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_tcf2h")
+
+[node name="World" type="Node2D" unique_id=1391320640]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1813840344]
+tile_map_data = PackedByteArray("AAAAAAsAAAAAAAAAAAABAAsAAAAAAAAAAAACAAsAAAAAAAAAAAADAAsAAAAAAAAAAAAEAAsAAAAAAAAAAAAFAAsAAAAAAAAAAAAGAAsAAAAAAAAAAAAHAAsAAAAAAAAAAAAIAAsAAAAAAAAAAAAJAAsAAAAAAAAAAAAKAAsAAAAAAAAAAAALAAsAAAAAAAAAAAAMAAsAAAAAAAAAAAANAAsAAAAAAAAAAAAOAAsAAAAAAAAAAAAPAAsAAAAAAAAAAAAQAAsAAAAAAAAAAAARAAsAAAAAAAAAAAADAAoAAAAAAAAAAAAHAAoAAAAAAAAAAAAIAAoAAAAAAAAAAAAMAAoAAAAAAAAAAAANAAoAAAAAAAAAAAAOAAoAAAAAAAAAAAAFAAgAAAAAAAAAAAAGAAgAAAAAAAAAAAAKAAYAAAAAAAAAAAALAAYAAAAAAAAAAAAOAAQAAAAAAAAAAAAPAAQAAAAAAAAAAAAHAAMAAAAAAAAAAAAGAAMAAAAAAAAAAAAFAAMAAAAAAAAAAAA=")
+tile_set = SubResource("TileSet_w81ou")
+
+[node name="Player" parent="." unique_id=1149262711 instance=ExtResource("2_tcf2h")]
+position = Vector2(76, 552)
