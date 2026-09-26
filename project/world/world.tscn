@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://c46oqfp7qv3t7" path="res://world/tileBrown_27.png" id="5_ov2xu"]
 [ext_resource type="Texture2D" uid="uid://b6chxavgo8tn8" path="res://world/tileBrown_18.png" id="6_mad0u"]
 [ext_resource type="PackedScene" uid="uid://fouf71sr1doj" path="res://world/hud.tscn" id="11_ov2xu"]
+[ext_resource type="Texture2D" uid="uid://bjkstq651wn1n" path="res://world/spikesHigh.png" id="12_mad0u"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dqqhb"]
 texture = ExtResource("2_ai45w")
@@ -50,6 +51,9 @@ sources/3 = SubResource("TileSetAtlasSource_h8lre")
 sources/4 = SubResource("TileSetAtlasSource_ysn08")
 sources/5 = SubResource("TileSetAtlasSource_m0cxt")
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w81ou"]
+size = Vector2(120.654274, 63.992146)
+
 [node name="World" type="Node2D" unique_id=1391320640]
 script = ExtResource("1_ov2xu")
 
@@ -86,3 +90,30 @@ position = Vector2(82, 331)
 
 [node name="Hud" parent="CanvasLayer" unique_id=1744792720 node_paths=PackedStringArray("world") instance=ExtResource("11_ov2xu")]
 world = NodePath("../..")
+
+[node name="Spikes" type="Area2D" parent="." unique_id=1928611988]
+position = Vector2(380, 447)
+
+[node name="Sprite2D" type="Sprite2D" parent="Spikes" unique_id=1502494955]
+scale = Vector2(2, 2)
+texture = ExtResource("12_mad0u")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Spikes" unique_id=1568113365]
+position = Vector2(3.0517578e-05, 0.15844727)
+scale = Vector2(1.0194411, 0.9014094)
+shape = SubResource("RectangleShape2D_w81ou")
+
+[node name="Spikes2" type="Area2D" parent="." unique_id=1723038034]
+position = Vector2(959, 447)
+
+[node name="Sprite2D" type="Sprite2D" parent="Spikes2" unique_id=1858957865]
+scale = Vector2(2, 2)
+texture = ExtResource("12_mad0u")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Spikes2" unique_id=1433538558]
+position = Vector2(0.5, -0.8415222)
+scale = Vector2(1.0194411, 0.9014094)
+shape = SubResource("RectangleShape2D_w81ou")
+
+[connection signal="body_entered" from="Spikes" to="." method="_on_spikes_body_entered"]
+[connection signal="body_entered" from="Spikes2" to="." method="_on_spikes_2_body_entered"]

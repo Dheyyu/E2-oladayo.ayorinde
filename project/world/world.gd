@@ -53,3 +53,10 @@ func _on_gem_collected() -> void:
 func _end_game() -> void:
 	get_tree().set_meta("score", score)
 	get_tree().change_scene_to_file("res://game_over/game_over.tscn")
+
+
+func _on_spikes_body_entered(body: Node2D) -> void:
+	_end_game()
+
+func _on_spikes_2_body_entered(body: Node2D) -> void:
+	_end_game()
