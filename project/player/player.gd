@@ -3,6 +3,8 @@ extends CharacterBody2D
 const SPEED := 300.0
 const JUMP_VELOCITY := -600.0
 
+@onready var _sprite := $AnimatedSprite2D
+
 
 func _physics_process(delta: float) -> void:
 	if not is_on_floor():
@@ -12,16 +14,16 @@ func _physics_process(delta: float) -> void:
 		velocity.y = JUMP_VELOCITY
 
 	var direction := Input.get_axis("move_left", "move_right")
-	if direction:
-		velocity.x = direction * SPEED
-		$AnimatedSprite2D.play("walk")
-	else:
+	if direction == 0.0:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
-		$AnimatedSprite2D.play("idle")
+		_sprite.play("idle")
+	else:
+		velocity.x = direction * SPEED
+		_sprite.play("walk")
 
 	if direction < 0:
-		$AnimatedSprite2D.flip_h = true
+		_sprite.flip_h = true
 	elif direction > 0:
-		$AnimatedSprite2D.flip_h = false
+		_sprite.flip_h = false
 
 	move_and_slide()
