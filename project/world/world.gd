@@ -1,7 +1,7 @@
 extends Node2D
 
 const GEM_SCENE := preload("res://gem/gem.tscn")
-const GAME_DURATION := 60.0
+const GAME_DURATION := 30.0
 const SPAWN_INTERVAL := 2.0
 
 var score := 0
