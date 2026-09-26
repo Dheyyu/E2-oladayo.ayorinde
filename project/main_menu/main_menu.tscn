@@ -1,0 +1,123 @@
+[gd_scene format=3 uid="uid://bbt8b6e4okyn1"]
+
+[ext_resource type="Texture2D" uid="uid://dsh44hgvaqjiy" path="res://world/set1_background.png" id="1_d3a7t"]
+[ext_resource type="Script" uid="uid://bll0t0lxdq66v" path="res://main_menu/main_menu.gd" id="1_oa53l"]
+[ext_resource type="Texture2D" uid="uid://b8bi7rsbuqkfg" path="res://world/set3_tiles.png" id="2_3shxk"]
+[ext_resource type="Texture2D" uid="uid://dy25b65mkf0nw" path="res://main_menu/arrow_basic_e_small.png" id="3_3shxk"]
+[ext_resource type="FontFile" uid="uid://cjewd1usjxpw1" path="res://main_menu/Kenney_Future.ttf" id="3_bws42"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_r4u2a"]
+font = ExtResource("3_bws42")
+font_size = 64
+font_color = Color(0.21960784, 0.14117648, 0.14901961, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_dg84a"]
+font = ExtResource("3_bws42")
+font_size = 32
+font_color = Color(0.21960784, 0.14117648, 0.14901961, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bws42"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3f7m4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3shxk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6tl50"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_hncm8"]
+font = ExtResource("3_bws42")
+font_size = 24
+font_color = Color(0.21960784, 0.14117648, 0.14901961, 1)
+
+[node name="MainMenu" type="Control" unique_id=1277796992]
+layout_mode = 3
+anchor_right = 0.275
+anchor_bottom = 0.342
+offset_left = 586.0
+offset_top = 277.0
+offset_right = 309.19998
+offset_bottom = 95.384
+script = ExtResource("1_oa53l")
+
+[node name="BackgroundBase" type="TextureRect" parent="." unique_id=1463978479]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -573.5
+offset_top = -332.5
+offset_right = 573.5
+offset_bottom = 332.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_d3a7t")
+expand_mode = 1
+
+[node name="BackgroundTiles" type="TextureRect" parent="." unique_id=2020181199]
+modulate = Color(1, 1, 1, 0.23921569)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -572.5
+offset_top = -327.0
+offset_right = 572.5
+offset_bottom = 327.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_3shxk")
+expand_mode = 3
+stretch_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1021041570]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=1590203493]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Desert Dash"
+label_settings = SubResource("LabelSettings_r4u2a")
+horizontal_alignment = 1
+
+[node name="InstructionsLabel" type="Label" parent="VBoxContainer" unique_id=40926770]
+layout_mode = 2
+text = "Instructions
+Arrow Keys or A/D to move
+Space to jump
+Collect as many gems as you can!"
+label_settings = SubResource("LabelSettings_dg84a")
+horizontal_alignment = 1
+
+[node name="PlayButton" type="Button" parent="VBoxContainer" unique_id=1480973976]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_bws42")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_3f7m4")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_3shxk")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_6tl50")
+icon = ExtResource("3_3shxk")
+icon_alignment = 1
+expand_icon = true
+
+[node name="PromptLabel" type="Label" parent="VBoxContainer" unique_id=1879092981]
+layout_mode = 2
+text = "Press Play to Start"
+label_settings = SubResource("LabelSettings_hncm8")
+horizontal_alignment = 1
+
+[connection signal="pressed" from="VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
