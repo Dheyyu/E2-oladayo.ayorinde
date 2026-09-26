@@ -3,10 +3,15 @@ extends CharacterBody2D
 const SPEED := 300.0
 const JUMP_VELOCITY := -600.0
 
+var _is_dead := false
+
 @onready var _sprite := $AnimatedSprite2D
 
 
 func _physics_process(delta: float) -> void:
+	if _is_dead:
+		return
+
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 
@@ -28,3 +33,12 @@ func _physics_process(delta: float) -> void:
 
 	position.x = clamp(position.x, 0, 1152)
 	move_and_slide()
+
+
+func die() -> void:
+	_is_dead = true
+	_sprite.play("dead")
+	await get_tree().create_timer(1.0).timeout
+	position = Vector2(150, 270)
+	velocity = Vector2.ZERO
+	_is_dead = false

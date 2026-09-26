@@ -3,12 +3,15 @@ extends Node2D
 const GEM_SCENE := preload("res://gem/gem.tscn")
 const GAME_DURATION := 45.0
 const SPAWN_INTERVAL := 2.0
+const LIVES := 3
 
 var score := 0
 var time_remaining := GAME_DURATION
+var lives := LIVES
 
 signal score_changed
 signal time_changed
+signal lives_changed
 
 
 func _ready() -> void:
@@ -21,6 +24,8 @@ func _ready() -> void:
 
 
 func _process(delta: float) -> void:
+	if time_remaining <= 0:
+		return
 	time_remaining -= delta
 	time_changed.emit()
 	if time_remaining <= 0:
@@ -48,13 +53,25 @@ func _on_gem_collected() -> void:
 	score_changed.emit()
 
 
-func _end_game() -> void:
-	get_tree().set_meta("score", score)
-	get_tree().change_scene_to_file("res://game_over/game_over.tscn")
-
-
 func _on_spikes_body_entered(body: Node2D) -> void:
-	_end_game()
+	if body is CharacterBody2D:
+		_lose_life()
+
 
 func _on_spikes_2_body_entered(body: Node2D) -> void:
-	_end_game()
+	if body is CharacterBody2D:
+		_lose_life()
+
+
+func _lose_life() -> void:
+	lives -= 1
+	lives_changed.emit()
+	if lives <= 0:
+		_end_game()
+	else:
+		$Player.die()
+
+
+func _end_game() -> void:
+	get_tree().set_meta("score", score)
+	get_tree().call_deferred("change_scene_to_file", "res://game_over/game_over.tscn")
