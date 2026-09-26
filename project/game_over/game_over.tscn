@@ -3,6 +3,8 @@
 [ext_resource type="Texture2D" uid="uid://cik871jv5cbf" path="res://game_over/text_gameover.png" id="1_eaxdo"]
 [ext_resource type="Script" uid="uid://dxi0psan18cuj" path="res://game_over/game_over.gd" id="1_ko24k"]
 [ext_resource type="Texture2D" uid="uid://dx40vhgfm1xyq" path="res://game_over/text_score.png" id="2_5x5gj"]
+[ext_resource type="Texture2D" uid="uid://w0qtyiqrhfh3" path="res://game_over/set4_background.png" id="2_otqin"]
+[ext_resource type="Texture2D" uid="uid://b8bi7rsbuqkfg" path="res://world/set3_tiles.png" id="3_8daw5"]
 [ext_resource type="Texture2D" uid="uid://gllus6ponkll" path="res://game_over/icon_repeat_outline.png" id="4_otqin"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_w81ou"]
@@ -30,6 +32,40 @@ offset_bottom = 20.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ko24k")
+
+[node name="BackgroundBase" type="TextureRect" parent="." unique_id=1494689402]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -586.0
+offset_top = -344.5
+offset_right = 586.0
+offset_bottom = 344.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_otqin")
+expand_mode = 1
+
+[node name="BackgroundTiles" type="TextureRect" parent="." unique_id=23094536]
+modulate = Color(1, 1, 1, 0.07058824)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -572.5
+offset_top = -327.0
+offset_right = 572.5
+offset_bottom = 327.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_8daw5")
+expand_mode = 3
+stretch_mode = 1
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1398712453]
 layout_mode = 1
