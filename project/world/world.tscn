@@ -1,16 +1,20 @@
 [gd_scene format=4 uid="uid://baswh2rh8bkxt"]
 
-[ext_resource type="Texture2D" uid="uid://bs7in0lhjrcr2" path="res://world/tileYellow_02.png" id="1_6xmxd"]
+[ext_resource type="Texture2D" uid="uid://dsh44hgvaqjiy" path="res://world/set1_background.png" id="1_sc4t8"]
+[ext_resource type="Texture2D" uid="uid://dyjfqnpej4sa2" path="res://world/set4_hills.png" id="2_4papg"]
 [ext_resource type="Texture2D" uid="uid://didkhfbgk8e52" path="res://world/tileBrown_01.png" id="2_ai45w"]
 [ext_resource type="PackedScene" uid="uid://dmm5hreia83re" path="res://player/player.tscn" id="2_tcf2h"]
 [ext_resource type="Texture2D" uid="uid://bo3mwxiotm7kq" path="res://world/tileBrown_02.png" id="3_4papg"]
+[ext_resource type="Texture2D" uid="uid://b8bi7rsbuqkfg" path="res://world/set3_tiles.png" id="3_fyhu2"]
 [ext_resource type="Texture2D" uid="uid://cov6bvofplbqo" path="res://world/tileBrown_03.png" id="4_fyhu2"]
 [ext_resource type="Texture2D" uid="uid://c46oqfp7qv3t7" path="res://world/tileBrown_27.png" id="5_ov2xu"]
 [ext_resource type="Texture2D" uid="uid://b6chxavgo8tn8" path="res://world/tileBrown_18.png" id="6_mad0u"]
-[ext_resource type="Texture2D" uid="uid://c64j068vnhdyw" path="res://world/tileBrown_09.png" id="7_ocfjn"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ai45w"]
+load_path = "res://.godot/imported/tileYellow_02.png-329758fa155b701a1e6a8d8b4bf5343c.ctex"
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tcf2h"]
-texture = ExtResource("1_6xmxd")
+texture = SubResource("CompressedTexture2D_ai45w")
 texture_region_size = Vector2i(64, 53)
 0:0/0 = 0
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -26.5, 32, -26.5, 32, 26.5, -32, 26.5)
@@ -56,8 +60,11 @@ texture_region_size = Vector2i(64, 53)
 0:0/0 = 0
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(32, -26.5, 32, 26.5, -32, 26.5, -32, -26.5)
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_4papg"]
+load_path = "res://.godot/imported/tileBrown_09.png-2b051267f49e6a653afc11add88fc131.ctex"
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j34ew"]
-texture = ExtResource("7_ocfjn")
+texture = SubResource("CompressedTexture2D_4papg")
 texture_region_size = Vector2i(64, 53)
 
 [sub_resource type="TileSet" id="TileSet_w81ou"]
@@ -72,6 +79,28 @@ sources/5 = SubResource("TileSetAtlasSource_m0cxt")
 sources/6 = SubResource("TileSetAtlasSource_j34ew")
 
 [node name="World" type="Node2D" unique_id=1391320640]
+
+[node name="Background" type="TextureRect" parent="." unique_id=148700628]
+offset_right = 1147.0
+offset_bottom = 665.0
+texture = ExtResource("1_sc4t8")
+expand_mode = 1
+
+[node name="Background2" type="TextureRect" parent="." unique_id=633952986]
+modulate = Color(1, 1, 1, 0.23921569)
+offset_right = 1150.0
+offset_bottom = 647.0
+texture = ExtResource("2_4papg")
+expand_mode = 1
+flip_h = true
+
+[node name="Background3" type="TextureRect" parent="." unique_id=325096812]
+modulate = Color(1, 1, 1, 0.23921569)
+offset_right = 1145.0
+offset_bottom = 654.0
+texture = ExtResource("3_fyhu2")
+expand_mode = 3
+stretch_mode = 1
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1813840344]
 tile_map_data = PackedByteArray("AAAAAAsABAAAAAAAAAABAAsABAAAAAAAAAACAAsABAAAAAAAAAADAAsABAAAAAAAAAAIAAsABAAAAAAAAAAHAAsABAAAAAAAAAAGAAsABAAAAAAAAAAFAAsABAAAAAAAAAABAAwABAAAAAAAAAAAAAwABAAAAAAAAAACAAwABAAAAAAAAAADAAwABAAAAAAAAAAEAAwABAAAAAAAAAAFAAwABAAAAAAAAAAJAAsABAAAAAAAAAAIAAwABAAAAAAAAAAHAAwABAAAAAAAAAAGAAwABAAAAAAAAAAJAAwABAAAAAAAAAAKAAwABAAAAAAAAAAMAAwABAAAAAAAAAANAAwABAAAAAAAAAAMAAsABAAAAAAAAAAKAAsABAAAAAAAAAANAAsABAAAAAAAAAAOAAsABAAAAAAAAAAPAAsABAAAAAAAAAD//wsABAAAAAAAAAD//wwABAAAAAAAAAAOAAwABAAAAAAAAAAPAAwABAAAAAAAAAAQAAwABAAAAAAAAAARAAwABAAAAAAAAAASAAwABAAAAAAAAAAQAAsABAAAAAAAAAARAAsABAAAAAAAAAASAAsABAAAAAAAAAAKAAoABAAAAAAAAAACAAkABAAAAAAAAAABAAkABAAAAAAAAAAAAAkABAAAAAAAAAABAAgABAAAAAAAAAACAAgABAAAAAAAAAAAAAoABAAAAAAAAAACAAoABQAAAAAAAAABAAoABAAAAAAAAAADAAoABAAAAAAAAAAEAAoABAAAAAAAAAAFAAoABAAAAAAAAAAGAAkAAwAAAAAAAAAFAAkAAgAAAAAAAAAEAAkAAgAAAAAAAAADAAkAAgAAAAAAAAAAAAcAAgAAAAAAAAABAAcAAgAAAAAAAAACAAcAAwAAAAAAAAAHAAoABAAAAAAAAAAHAAkABAAAAAAAAAAHAAgABAAAAAAAAAAHAAcABAAAAAAAAAAHAAYABAAAAAAAAAAJAAYABAAAAAAAAAAJAAkABAAAAAAAAAAJAAgABAAAAAAAAAAJAAcABAAAAAAAAAAIAAcABAAAAAAAAAAIAAkABAAAAAAAAAAJAAoABAAAAAAAAAAIAAoABAAAAAAAAAARAAcABAAAAAAAAAAAAAgABQAAAAAAAAAGAAoABQAAAAAAAAAEAAsABQAAAAAAAAAIAAgABQAAAAAAAAAIAAYABQAAAAAAAAAHAAUAAQAAAAAAAAAIAAUAAgAAAAAAAAAJAAUAAwAAAAAAAAAKAAkAAgAAAAAAAAALAAkAAgAAAAAAAAAMAAoABAAAAAAAAAANAAoABAAAAAAAAAANAAkABAAAAAAAAAANAAgABAAAAAAAAAANAAcAAwAAAAAAAAAMAAcAAQAAAAAAAAAMAAgABQAAAAAAAAAMAAkABAAAAAAAAAALAAoABAAAAAAAAAALAAsABAAAAAAAAAALAAwABAAAAAAAAAAMAAAABAAAAAAAAAANAAAABAAAAAAAAAANAAEABAAAAAAAAAANAAIABAAAAAAAAAAMAAEABAAAAAAAAAAMAAIABAAAAAAAAAANAAMAAQAAAAAAADAMAAMAAwAAAAAAADAQAAoABAAAAAAAAAARAAkABAAAAAAAAAARAAoABAAAAAAAAAASAAoABAAAAAAAAAASAAkABAAAAAAAAAAQAAkABAAAAAAAAAAQAAgABAAAAAAAAAARAAgABAAAAAAAAAASAAgABAAAAAAAAAASAAcABAAAAAAAAAAQAAcABAAAAAAAAAAOAAoABAAAAAAAAAAPAAoABAAAAAAAAAAOAAkAAQAAAAAAAAAPAAkAAwAAAAAAAAASAAYAAwAAAAAAAAARAAYAAwAAAAAAAAAQAAYAAQAAAAAAAAA=")
