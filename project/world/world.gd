@@ -25,8 +25,6 @@ func _process(delta: float) -> void:
 	time_changed.emit()
 	if time_remaining <= 0:
 		_end_game()
-	if $Player.position.y > 800:
-		_end_game()
 
 
 func _spawn_gem() -> void:

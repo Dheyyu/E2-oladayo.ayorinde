@@ -26,4 +26,5 @@ func _physics_process(delta: float) -> void:
 	elif direction > 0:
 		_sprite.flip_h = false
 
+	position.x = clamp(position.x, 0, 1152)
 	move_and_slide()
