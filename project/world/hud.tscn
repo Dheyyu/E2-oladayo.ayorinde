@@ -11,28 +11,33 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_oerii")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1301536854]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1339178600]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 23.0
+grow_horizontal = 2
 
-[node name="TimeLabel" type="Label" parent="HBoxContainer" unique_id=223076468]
+[node name="TimeLabel" type="Label" parent="HBoxContainer" unique_id=1827903988]
 unique_name_in_owner = true
 layout_mode = 2
+size_flags_horizontal = 3
 text = "Time: 60"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ScoreLabel" type="Label" parent="HBoxContainer" unique_id=1758700968]
+[node name="ScoreLabel" type="Label" parent="HBoxContainer" unique_id=468366196]
 unique_name_in_owner = true
 layout_mode = 2
+size_flags_horizontal = 3
 text = "Score: 0"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="LivesLabel2" type="Label" parent="HBoxContainer" unique_id=986145049]
+[node name="LivesLabel" type="Label" parent="HBoxContainer" unique_id=1122968411]
 unique_name_in_owner = true
 layout_mode = 2
+size_flags_horizontal = 3
 text = "Lives: 3"
 horizontal_alignment = 1
 vertical_alignment = 1

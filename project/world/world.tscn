@@ -40,7 +40,6 @@ texture_region_size = Vector2i(64, 53)
 texture = ExtResource("6_mad0u")
 texture_region_size = Vector2i(64, 53)
 0:0/0 = 0
-0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(32, -26.5, 32, 26.5, -32, 26.5, -32, -26.5)
 
 [sub_resource type="TileSet" id="TileSet_w81ou"]
 tile_size = Vector2i(64, 53)
@@ -83,5 +82,7 @@ tile_set = SubResource("TileSet_w81ou")
 [node name="Player" parent="." unique_id=1149262711 instance=ExtResource("2_tcf2h")]
 position = Vector2(82, 331)
 
-[node name="Hud" parent="." unique_id=1744792720 node_paths=PackedStringArray("world") instance=ExtResource("11_ov2xu")]
-world = NodePath("..")
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1451417249]
+
+[node name="Hud" parent="CanvasLayer" unique_id=1744792720 node_paths=PackedStringArray("world") instance=ExtResource("11_ov2xu")]
+world = NodePath("../..")
