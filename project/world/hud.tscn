@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://fouf71sr1doj"]
+
+[ext_resource type="Script" uid="uid://c5hswot8jw7gl" path="res://world/hud.gd" id="1_oerii"]
+
+[node name="Hud" type="Control" unique_id=1744792720]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_oerii")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1301536854]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TimeLabel" type="Label" parent="HBoxContainer" unique_id=223076468]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Time: 60"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScoreLabel" type="Label" parent="HBoxContainer" unique_id=1758700968]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Score: 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LivesLabel2" type="Label" parent="HBoxContainer" unique_id=986145049]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Lives: 3"
+horizontal_alignment = 1
+vertical_alignment = 1

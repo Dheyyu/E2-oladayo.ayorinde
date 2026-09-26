@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://cov6bvofplbqo" path="res://world/tileBrown_03.png" id="4_fyhu2"]
 [ext_resource type="Texture2D" uid="uid://c46oqfp7qv3t7" path="res://world/tileBrown_27.png" id="5_ov2xu"]
 [ext_resource type="Texture2D" uid="uid://b6chxavgo8tn8" path="res://world/tileBrown_18.png" id="6_mad0u"]
+[ext_resource type="PackedScene" uid="uid://fouf71sr1doj" path="res://world/hud.tscn" id="11_ov2xu"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dqqhb"]
 texture = ExtResource("2_ai45w")
@@ -81,3 +82,6 @@ tile_set = SubResource("TileSet_w81ou")
 
 [node name="Player" parent="." unique_id=1149262711 instance=ExtResource("2_tcf2h")]
 position = Vector2(82, 331)
+
+[node name="Hud" parent="." unique_id=1744792720 node_paths=PackedStringArray("world") instance=ExtResource("11_ov2xu")]
+world = NodePath("..")
