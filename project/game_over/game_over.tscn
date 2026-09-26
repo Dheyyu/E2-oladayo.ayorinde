@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://dk6sru86vgrvm"]
+
+[ext_resource type="Texture2D" uid="uid://cik871jv5cbf" path="res://game_over/text_gameover.png" id="1_eaxdo"]
+[ext_resource type="Script" uid="uid://dxi0psan18cuj" path="res://game_over/game_over.gd" id="1_ko24k"]
+[ext_resource type="Texture2D" uid="uid://dx40vhgfm1xyq" path="res://game_over/text_score.png" id="2_5x5gj"]
+[ext_resource type="Texture2D" uid="uid://gllus6ponkll" path="res://game_over/icon_repeat_outline.png" id="4_otqin"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_w81ou"]
+font_size = 64
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w81ou"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mpdhx"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8vqkf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jggmm"]
+
+[node name="GameOver" type="Control" unique_id=262345992]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ko24k")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1398712453]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="GameOverImage" type="TextureRect" parent="VBoxContainer" unique_id=129522853]
+custom_minimum_size = Vector2(400, 100)
+layout_mode = 2
+texture = ExtResource("1_eaxdo")
+expand_mode = 2
+
+[node name="GameOverImage2" type="TextureRect" parent="VBoxContainer" unique_id=1947337907]
+custom_minimum_size = Vector2(200, 80)
+layout_mode = 2
+texture = ExtResource("2_5x5gj")
+expand_mode = 3
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=894625896]
+unique_name_in_owner = true
+layout_mode = 2
+text = "0"
+label_settings = SubResource("LabelSettings_w81ou")
+horizontal_alignment = 1
+
+[node name="PlayAgainButton" type="Button" parent="VBoxContainer" unique_id=1710217249]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_w81ou")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_mpdhx")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_8vqkf")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jggmm")
+icon = ExtResource("4_otqin")
+icon_alignment = 1
+expand_icon = true
+
+[connection signal="pressed" from="VBoxContainer/PlayAgainButton" to="." method="_on_play_again_button_pressed"]

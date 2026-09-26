@@ -11,26 +11,6 @@
 [ext_resource type="Texture2D" uid="uid://c46oqfp7qv3t7" path="res://world/tileBrown_27.png" id="5_ov2xu"]
 [ext_resource type="Texture2D" uid="uid://b6chxavgo8tn8" path="res://world/tileBrown_18.png" id="6_mad0u"]
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ai45w"]
-load_path = "res://.godot/imported/tileYellow_02.png-329758fa155b701a1e6a8d8b4bf5343c.ctex"
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tcf2h"]
-texture = SubResource("CompressedTexture2D_ai45w")
-texture_region_size = Vector2i(64, 53)
-0:0/0 = 0
-0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -26.5, 32, -26.5, 32, 26.5, -32, 26.5)
-1:0/0 = 0
-2:0/0 = 0
-3:0/0 = 0
-0:1/0 = 0
-1:1/0 = 0
-2:1/0 = 0
-3:1/0 = 0
-0:2/0 = 0
-1:2/0 = 0
-2:2/0 = 0
-3:2/0 = 0
-
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dqqhb"]
 texture = ExtResource("2_ai45w")
 texture_region_size = Vector2i(64, 53)
@@ -61,23 +41,14 @@ texture_region_size = Vector2i(64, 53)
 0:0/0 = 0
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(32, -26.5, 32, 26.5, -32, 26.5, -32, -26.5)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_4papg"]
-load_path = "res://.godot/imported/tileBrown_09.png-2b051267f49e6a653afc11add88fc131.ctex"
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j34ew"]
-texture = SubResource("CompressedTexture2D_4papg")
-texture_region_size = Vector2i(64, 53)
-
 [sub_resource type="TileSet" id="TileSet_w81ou"]
 tile_size = Vector2i(64, 53)
 physics_layer_0/collision_layer = 1
-sources/0 = SubResource("TileSetAtlasSource_tcf2h")
 sources/1 = SubResource("TileSetAtlasSource_dqqhb")
 sources/2 = SubResource("TileSetAtlasSource_b2suy")
 sources/3 = SubResource("TileSetAtlasSource_h8lre")
 sources/4 = SubResource("TileSetAtlasSource_ysn08")
 sources/5 = SubResource("TileSetAtlasSource_m0cxt")
-sources/6 = SubResource("TileSetAtlasSource_j34ew")
 
 [node name="World" type="Node2D" unique_id=1391320640]
 script = ExtResource("1_ov2xu")
