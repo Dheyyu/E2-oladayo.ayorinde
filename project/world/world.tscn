@@ -1,7 +1,13 @@
 [gd_scene format=4 uid="uid://baswh2rh8bkxt"]
 
 [ext_resource type="Texture2D" uid="uid://bs7in0lhjrcr2" path="res://world/tileYellow_02.png" id="1_6xmxd"]
+[ext_resource type="Texture2D" uid="uid://didkhfbgk8e52" path="res://world/tileBrown_01.png" id="2_ai45w"]
 [ext_resource type="PackedScene" uid="uid://dmm5hreia83re" path="res://player/player.tscn" id="2_tcf2h"]
+[ext_resource type="Texture2D" uid="uid://bo3mwxiotm7kq" path="res://world/tileBrown_02.png" id="3_4papg"]
+[ext_resource type="Texture2D" uid="uid://cov6bvofplbqo" path="res://world/tileBrown_03.png" id="4_fyhu2"]
+[ext_resource type="Texture2D" uid="uid://c46oqfp7qv3t7" path="res://world/tileBrown_27.png" id="5_ov2xu"]
+[ext_resource type="Texture2D" uid="uid://b6chxavgo8tn8" path="res://world/tileBrown_18.png" id="6_mad0u"]
+[ext_resource type="Texture2D" uid="uid://c64j068vnhdyw" path="res://world/tileBrown_09.png" id="7_ocfjn"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tcf2h"]
 texture = ExtResource("1_6xmxd")
@@ -20,16 +26,56 @@ texture_region_size = Vector2i(64, 53)
 2:2/0 = 0
 3:2/0 = 0
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dqqhb"]
+texture = ExtResource("2_ai45w")
+texture_region_size = Vector2i(64, 53)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(32, -26.5, 32, 26.5, -32, 26.5, -32, -26.5)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_b2suy"]
+texture = ExtResource("3_4papg")
+texture_region_size = Vector2i(64, 53)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(32, -26.5, 32, 26.5, -32, 26.5, -32, -26.5)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_h8lre"]
+texture = ExtResource("4_fyhu2")
+texture_region_size = Vector2i(64, 53)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(32, -26.5, 32, 26.5, -32, 26.5, -32, -26.5)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ysn08"]
+texture = ExtResource("5_ov2xu")
+texture_region_size = Vector2i(64, 53)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(32, -26.5, 32, 26.5, -32, 26.5, -32, -26.5)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m0cxt"]
+texture = ExtResource("6_mad0u")
+texture_region_size = Vector2i(64, 53)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(32, -26.5, 32, 26.5, -32, 26.5, -32, -26.5)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j34ew"]
+texture = ExtResource("7_ocfjn")
+texture_region_size = Vector2i(64, 53)
+
 [sub_resource type="TileSet" id="TileSet_w81ou"]
 tile_size = Vector2i(64, 53)
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_tcf2h")
+sources/1 = SubResource("TileSetAtlasSource_dqqhb")
+sources/2 = SubResource("TileSetAtlasSource_b2suy")
+sources/3 = SubResource("TileSetAtlasSource_h8lre")
+sources/4 = SubResource("TileSetAtlasSource_ysn08")
+sources/5 = SubResource("TileSetAtlasSource_m0cxt")
+sources/6 = SubResource("TileSetAtlasSource_j34ew")
 
 [node name="World" type="Node2D" unique_id=1391320640]
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1813840344]
-tile_map_data = PackedByteArray("AAAAAAsAAAAAAAAAAAABAAsAAAAAAAAAAAACAAsAAAAAAAAAAAADAAsAAAAAAAAAAAAEAAsAAAAAAAAAAAAFAAsAAAAAAAAAAAAGAAsAAAAAAAAAAAAHAAsAAAAAAAAAAAAIAAsAAAAAAAAAAAAJAAsAAAAAAAAAAAAKAAsAAAAAAAAAAAALAAsAAAAAAAAAAAAMAAsAAAAAAAAAAAANAAsAAAAAAAAAAAAOAAsAAAAAAAAAAAAPAAsAAAAAAAAAAAAQAAsAAAAAAAAAAAARAAsAAAAAAAAAAAADAAoAAAAAAAAAAAAHAAoAAAAAAAAAAAAIAAoAAAAAAAAAAAAMAAoAAAAAAAAAAAANAAoAAAAAAAAAAAAOAAoAAAAAAAAAAAAFAAgAAAAAAAAAAAAGAAgAAAAAAAAAAAAKAAYAAAAAAAAAAAALAAYAAAAAAAAAAAAOAAQAAAAAAAAAAAAPAAQAAAAAAAAAAAAHAAMAAAAAAAAAAAAGAAMAAAAAAAAAAAAFAAMAAAAAAAAAAAA=")
+tile_map_data = PackedByteArray("AAAAAAsABAAAAAAAAAABAAsABAAAAAAAAAACAAsABAAAAAAAAAADAAsABAAAAAAAAAAIAAsABAAAAAAAAAAHAAsABAAAAAAAAAAGAAsABAAAAAAAAAAFAAsABAAAAAAAAAABAAwABAAAAAAAAAAAAAwABAAAAAAAAAACAAwABAAAAAAAAAADAAwABAAAAAAAAAAEAAwABAAAAAAAAAAFAAwABAAAAAAAAAAJAAsABAAAAAAAAAAIAAwABAAAAAAAAAAHAAwABAAAAAAAAAAGAAwABAAAAAAAAAAJAAwABAAAAAAAAAAKAAwABAAAAAAAAAAMAAwABAAAAAAAAAANAAwABAAAAAAAAAAMAAsABAAAAAAAAAAKAAsABAAAAAAAAAANAAsABAAAAAAAAAAOAAsABAAAAAAAAAAPAAsABAAAAAAAAAD//wsABAAAAAAAAAD//wwABAAAAAAAAAAOAAwABAAAAAAAAAAPAAwABAAAAAAAAAAQAAwABAAAAAAAAAARAAwABAAAAAAAAAASAAwABAAAAAAAAAAQAAsABAAAAAAAAAARAAsABAAAAAAAAAASAAsABAAAAAAAAAAKAAoABAAAAAAAAAACAAkABAAAAAAAAAABAAkABAAAAAAAAAAAAAkABAAAAAAAAAABAAgABAAAAAAAAAACAAgABAAAAAAAAAAAAAoABAAAAAAAAAACAAoABQAAAAAAAAABAAoABAAAAAAAAAADAAoABAAAAAAAAAAEAAoABAAAAAAAAAAFAAoABAAAAAAAAAAGAAkAAwAAAAAAAAAFAAkAAgAAAAAAAAAEAAkAAgAAAAAAAAADAAkAAgAAAAAAAAAAAAcAAgAAAAAAAAABAAcAAgAAAAAAAAACAAcAAwAAAAAAAAAHAAoABAAAAAAAAAAHAAkABAAAAAAAAAAHAAgABAAAAAAAAAAHAAcABAAAAAAAAAAHAAYABAAAAAAAAAAJAAYABAAAAAAAAAAJAAkABAAAAAAAAAAJAAgABAAAAAAAAAAJAAcABAAAAAAAAAAIAAcABAAAAAAAAAAIAAkABAAAAAAAAAAJAAoABAAAAAAAAAAIAAoABAAAAAAAAAARAAcABAAAAAAAAAAAAAgABQAAAAAAAAAGAAoABQAAAAAAAAAEAAsABQAAAAAAAAAIAAgABQAAAAAAAAAIAAYABQAAAAAAAAAHAAUAAQAAAAAAAAAIAAUAAgAAAAAAAAAJAAUAAwAAAAAAAAAKAAkAAgAAAAAAAAALAAkAAgAAAAAAAAAMAAoABAAAAAAAAAANAAoABAAAAAAAAAANAAkABAAAAAAAAAANAAgABAAAAAAAAAANAAcAAwAAAAAAAAAMAAcAAQAAAAAAAAAMAAgABQAAAAAAAAAMAAkABAAAAAAAAAALAAoABAAAAAAAAAALAAsABAAAAAAAAAALAAwABAAAAAAAAAAMAAAABAAAAAAAAAANAAAABAAAAAAAAAANAAEABAAAAAAAAAANAAIABAAAAAAAAAAMAAEABAAAAAAAAAAMAAIABAAAAAAAAAANAAMAAQAAAAAAADAMAAMAAwAAAAAAADAQAAoABAAAAAAAAAARAAkABAAAAAAAAAARAAoABAAAAAAAAAASAAoABAAAAAAAAAASAAkABAAAAAAAAAAQAAkABAAAAAAAAAAQAAgABAAAAAAAAAARAAgABAAAAAAAAAASAAgABAAAAAAAAAASAAcABAAAAAAAAAAQAAcABAAAAAAAAAAOAAoABAAAAAAAAAAPAAoABAAAAAAAAAAOAAkAAQAAAAAAAAAPAAkAAwAAAAAAAAASAAYAAwAAAAAAAAARAAYAAwAAAAAAAAAQAAYAAQAAAAAAAAA=")
 tile_set = SubResource("TileSet_w81ou")
 
 [node name="Player" parent="." unique_id=1149262711 instance=ExtResource("2_tcf2h")]
-position = Vector2(76, 552)
+position = Vector2(82, 331)
