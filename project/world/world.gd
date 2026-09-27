@@ -72,11 +72,6 @@ func _on_spikes_body_entered(body: Node2D) -> void:
 		_lose_life()
 
 
-func _on_spikes_2_body_entered(body: Node2D) -> void:
-	if body is CharacterBody2D:
-		_lose_life()
-
-
 func _lose_life() -> void:
 	lives -= 1
 	lives_changed.emit()
