@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://cuqqkuhdu166i"]
+
+[ext_resource type="Script" uid="uid://bfjv8503cy0xv" path="res://alien/alien.gd" id="1_c261d"]
+[ext_resource type="Texture2D" uid="uid://d02181n51xftx" path="res://alien/enemyFloating_1.png" id="2_84sgx"]
+[ext_resource type="Texture2D" uid="uid://bkppescyvvtnk" path="res://alien/enemyFloating_2.png" id="3_lj1j2"]
+[ext_resource type="Texture2D" uid="uid://cg6vuuuslivjx" path="res://alien/enemyFloating_3.png" id="4_kbiwq"]
+[ext_resource type="Texture2D" uid="uid://dyj0dm2mku8f" path="res://alien/enemyFloating_4.png" id="5_bxau2"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_w81ou"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_84sgx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_lj1j2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_kbiwq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_bxau2")
+}],
+"loop": 1,
+"name": &"float",
+"speed": 8.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8vqkf"]
+radius = 25.0
+
+[node name="Alien" type="Area2D" unique_id=1768075685]
+script = ExtResource("1_c261d")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1077694160]
+sprite_frames = SubResource("SpriteFrames_w81ou")
+animation = &"float"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1131246222]
+shape = SubResource("CircleShape2D_8vqkf")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,6 +1,8 @@
 extends Node2D
 
+
 const GEM_SCENE := preload("res://gem/gem.tscn")
+const ALIEN_SCENE := preload("res://alien/alien.tscn")
 const GAME_DURATION := 45.0
 const SPAWN_INTERVAL := 2.0
 const LIVES := 3
@@ -16,6 +18,7 @@ signal lives_changed
 
 func _ready() -> void:
 	_spawn_gem()
+	_spawn_alien()
 	var timer := Timer.new()
 	timer.wait_time = SPAWN_INTERVAL
 	timer.autostart = true
@@ -48,17 +51,29 @@ func _spawn_gem() -> void:
 	add_child(gem)
 
 
+func _spawn_alien() -> void:
+	var spawn_positions: Array[Vector2] = [
+		Vector2(400, 200),
+		Vector2(700, 150),
+		Vector2(900, 250),
+	]
+	for i in range(2):
+		var alien: Node2D = ALIEN_SCENE.instantiate()
+		alien.position = spawn_positions[i]
+		alien.body_hit.connect(_on_alien_body_hit)
+		add_child(alien)
+
+
 func _on_gem_collected() -> void:
 	score += 1
 	score_changed.emit()
 
 
+func _on_alien_body_hit() -> void:
+	_lose_life()
+
+
 func _on_spikes_body_entered(body: Node2D) -> void:
-	if body is CharacterBody2D:
-		_lose_life()
-
-
-func _on_spikes_2_body_entered(body: Node2D) -> void:
 	if body is CharacterBody2D:
 		_lose_life()
 
