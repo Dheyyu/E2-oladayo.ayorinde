@@ -9,6 +9,7 @@ func _ready() -> void:
 	world.lives_changed.connect(_update_lives)
 	_update_score()
 	_update_time()
+	_update_lives()
 
 
 func _update_score() -> void:
