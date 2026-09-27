@@ -52,16 +52,10 @@ func _spawn_gem() -> void:
 
 
 func _spawn_alien() -> void:
-	var spawn_positions: Array[Vector2] = [
-		Vector2(400, 200),
-		Vector2(700, 150),
-		Vector2(900, 250),
-	]
-	for i in range(2):
-		var alien: Node2D = ALIEN_SCENE.instantiate()
-		alien.position = spawn_positions[i]
-		alien.body_hit.connect(_on_alien_body_hit)
-		add_child(alien)
+	var alien: Node2D = ALIEN_SCENE.instantiate()
+	alien.position = Vector2(400, 200)
+	alien.body_hit.connect(_on_alien_body_hit)
+	add_child(alien)
 
 
 func _on_gem_collected() -> void:
@@ -74,6 +68,11 @@ func _on_alien_body_hit() -> void:
 
 
 func _on_spikes_body_entered(body: Node2D) -> void:
+	if body is CharacterBody2D:
+		_lose_life()
+
+
+func _on_spikes_2_body_entered(body: Node2D) -> void:
 	if body is CharacterBody2D:
 		_lose_life()
 
