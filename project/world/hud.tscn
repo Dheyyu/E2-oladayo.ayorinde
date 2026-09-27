@@ -2,6 +2,18 @@
 
 [ext_resource type="Script" uid="uid://c5hswot8jw7gl" path="res://world/hud.gd" id="1_oerii"]
 
+[sub_resource type="LabelSettings" id="LabelSettings_mad0u"]
+font_size = 24
+font_color = Color(0.21960784, 0.14117648, 0.14901961, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_oerii"]
+font_size = 24
+font_color = Color(0.21960784, 0.14117648, 0.14901961, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_ve3w8"]
+font_size = 24
+font_color = Color(0.21960784, 0.14117648, 0.14901961, 1)
+
 [node name="Hud" type="Control" unique_id=1744792720]
 layout_mode = 3
 anchors_preset = 15
@@ -23,6 +35,7 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Time: "
+label_settings = SubResource("LabelSettings_mad0u")
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -31,6 +44,7 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Score: 0"
+label_settings = SubResource("LabelSettings_oerii")
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -39,5 +53,6 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Lives: 3"
+label_settings = SubResource("LabelSettings_ve3w8")
 horizontal_alignment = 1
 vertical_alignment = 1
