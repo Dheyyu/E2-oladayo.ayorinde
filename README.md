@@ -14,7 +14,10 @@ Desert Dash — a 2D desert platformer where you collect gems to complete the le
 
 ## Custom Mechanic
 
-Timed gem collection: Gems spawn randomly across the platforms at set intervals. The player has 45 seconds to collect as many gems as possible before time runs out. The HUD shows the time remaining and gems collected. The game ends when the timer hits zero, the player falls off the map, or the player touches spikes. The final score is shown on the game over screen.
+Timed gem collection with hazards: Gems spawn randomly across platforms at set intervals.
+Spikes and floating aliens act as hazards; touching either kills the player.
+The player has 3 lives shown in the HUD. Losing all lives or running out of time ends the game.
+The final score is shown on the game over screen.
 
 ## Third-Party Assets
 
