@@ -11,6 +11,9 @@ Desert Dash — a 2D desert platformer where you collect gems to complete the le
 | Left / A  | Move left   |
 | Right / D | Move right  |
 | Space | Jump        |
+| Left Mouse Button | Move left |
+| Right Mouse Button | Move right |
+| Middle Mouse Button | Jump |
 
 ## Custom Mechanic
 

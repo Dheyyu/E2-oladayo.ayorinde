@@ -95,13 +95,16 @@ label_settings = SubResource("LabelSettings_r4u2a")
 horizontal_alignment = 1
 
 [node name="InstructionsLabel" type="Label" parent="VBoxContainer" unique_id=40926770]
+custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
-text = "Instructions
-Arrow Keys or A/D to move
-Space to jump
-Collect as many gems as you can!"
+text = "INSTRUCTIONS
+KEYBOARD: A | D OR ARROW KEYS TO MOVE, SPACE TO JUMP
+MOUSE: LEFT/RIGHT CLICK TO MOVE, MIDDLE CLICK TO JUMP
+COLLECT AS MANY GEMS AS YOU CAN!"
 label_settings = SubResource("LabelSettings_dg84a")
 horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
 
 [node name="PlayButton" type="Button" parent="VBoxContainer" unique_id=1480973976]
 custom_minimum_size = Vector2(80, 80)
