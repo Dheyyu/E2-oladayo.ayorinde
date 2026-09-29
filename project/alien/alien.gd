@@ -1,13 +1,12 @@
 extends Area2D
 
-
 const SPEED := 100.0
+
+signal body_hit
 
 var _direction := 1.0
 var _float_time := 0.0
 var _start_y := 0.0
-
-signal body_hit
 
 
 func _ready() -> void:

@@ -1,19 +1,18 @@
 extends Node2D
 
-
 const GEM_SCENE := preload("res://gem/gem.tscn")
 const ALIEN_SCENE := preload("res://alien/alien.tscn")
 const GAME_DURATION := 45.0
 const SPAWN_INTERVAL := 2.0
 const LIVES := 3
 
-var score := 0
-var time_remaining := GAME_DURATION
-var lives := LIVES
-
 signal score_changed
 signal time_changed
 signal lives_changed
+
+var score := 0
+var time_remaining := GAME_DURATION
+var lives := LIVES
 
 
 func _ready() -> void:
