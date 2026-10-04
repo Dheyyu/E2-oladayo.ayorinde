@@ -24,7 +24,7 @@ The final score is shown on the game over screen.
 
 ## Juice
 
-Screen shake on player death and squash and stretch on jump and landing, inspired by [Juice It or Lose It](https://www.youtube.com/watch?v=Fy0aCDmgnxg).
+Screen shake on player death, squash and stretch on jump and landing, and gem pop animation on collect, inspired by [Juice It or Lose It](https://www.youtube.com/watch?v=Fy0aCDmgnxg).
 
 ## Third-Party Assets
 
