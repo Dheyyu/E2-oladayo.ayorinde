@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bkppescyvvtnk"
-path="res://.godot/imported/enemyFloating_2.png-c223382de330ec1f75dbf66cceeb3906.ctex"
+uid="uid://dlwpytc3fur4s"
+path="res://.godot/imported/player_walk_2.png-8fd6b117b0bda31e6924062a5304c302.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://alien/enemyFloating_2.png"
-dest_files=["res://.godot/imported/enemyFloating_2.png-c223382de330ec1f75dbf66cceeb3906.ctex"]
+source_file="res://player/player_walk_2.png"
+dest_files=["res://.godot/imported/player_walk_2.png-8fd6b117b0bda31e6924062a5304c302.ctex"]
 
 [params]
 

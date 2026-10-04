@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://dk6sru86vgrvm"]
 
-[ext_resource type="Texture2D" uid="uid://cik871jv5cbf" path="res://game_over/text_gameover.png" id="1_eaxdo"]
+[ext_resource type="Texture2D" uid="uid://cik871jv5cbf" path="res://game_over/game_over_text.png" id="1_eaxdo"]
 [ext_resource type="Script" uid="uid://dxi0psan18cuj" path="res://game_over/game_over.gd" id="1_ko24k"]
-[ext_resource type="Texture2D" uid="uid://dx40vhgfm1xyq" path="res://game_over/text_score.png" id="2_5x5gj"]
-[ext_resource type="Texture2D" uid="uid://w0qtyiqrhfh3" path="res://game_over/set4_background.png" id="2_otqin"]
-[ext_resource type="Texture2D" uid="uid://b8bi7rsbuqkfg" path="res://world/set3_tiles.png" id="3_8daw5"]
-[ext_resource type="Texture2D" uid="uid://gllus6ponkll" path="res://game_over/icon_repeat_outline.png" id="4_otqin"]
+[ext_resource type="Texture2D" uid="uid://dx40vhgfm1xyq" path="res://game_over/score_text.png" id="2_5x5gj"]
+[ext_resource type="Texture2D" uid="uid://w0qtyiqrhfh3" path="res://game_over/background.png" id="2_otqin"]
+[ext_resource type="Texture2D" uid="uid://b8bi7rsbuqkfg" path="res://world/tiles_background.png" id="3_8daw5"]
+[ext_resource type="Texture2D" uid="uid://gllus6ponkll" path="res://game_over/replay_icon.png" id="4_otqin"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_w81ou"]
 font_size = 64

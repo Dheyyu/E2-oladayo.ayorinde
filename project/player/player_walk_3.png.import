@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c46oqfp7qv3t7"
-path="res://.godot/imported/tileBrown_27.png-6cf0bc603e2912c274b26b763c56fcfc.ctex"
+uid="uid://bofxixix7v7gw"
+path="res://.godot/imported/player_walk_3.png-297c08803fb316df56813d638e67dcb3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://world/tileBrown_27.png"
-dest_files=["res://.godot/imported/tileBrown_27.png-6cf0bc603e2912c274b26b763c56fcfc.ctex"]
+source_file="res://player/player_walk_3.png"
+dest_files=["res://.godot/imported/player_walk_3.png-297c08803fb316df56813d638e67dcb3.ctex"]
 
 [params]
 

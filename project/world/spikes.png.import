@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cg6vuuuslivjx"
-path="res://.godot/imported/enemyFloating_3.png-3746355eba6024b30f792e4c524f069d.ctex"
+uid="uid://bjkstq651wn1n"
+path="res://.godot/imported/spikes.png-81ee6f5c666500911ce7a116f85f1fc1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://alien/enemyFloating_3.png"
-dest_files=["res://.godot/imported/enemyFloating_3.png-3746355eba6024b30f792e4c524f069d.ctex"]
+source_file="res://world/spikes.png"
+dest_files=["res://.godot/imported/spikes.png-81ee6f5c666500911ce7a116f85f1fc1.ctex"]
 
 [params]
 

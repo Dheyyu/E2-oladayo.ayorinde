@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bo3mwxiotm7kq"
-path="res://.godot/imported/tileBrown_02.png-c9b760e1d6ee6d377c2b6ec3cf73b89c.ctex"
+uid="uid://dyj0dm2mku8f"
+path="res://.godot/imported/alien_4.png-3ef33bf8cedfd4ad4fb4b5af377b4d59.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://world/tileBrown_02.png"
-dest_files=["res://.godot/imported/tileBrown_02.png-c9b760e1d6ee6d377c2b6ec3cf73b89c.ctex"]
+source_file="res://alien/alien_4.png"
+dest_files=["res://.godot/imported/alien_4.png-3ef33bf8cedfd4ad4fb4b5af377b4d59.ctex"]
 
 [params]
 

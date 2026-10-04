@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bofxixix7v7gw"
-path="res://.godot/imported/playerRed_walk3.png-9e8671d478aee01ed9f8a7c37ae5b472.ctex"
+uid="uid://bkppescyvvtnk"
+path="res://.godot/imported/alien_2.png-cd41c4f0e34367d78a3eebf04e2c1e07.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://player/playerRed_walk3.png"
-dest_files=["res://.godot/imported/playerRed_walk3.png-9e8671d478aee01ed9f8a7c37ae5b472.ctex"]
+source_file="res://alien/alien_2.png"
+dest_files=["res://.godot/imported/alien_2.png-cd41c4f0e34367d78a3eebf04e2c1e07.ctex"]
 
 [params]
 

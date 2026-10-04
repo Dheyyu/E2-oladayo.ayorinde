@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dx40vhgfm1xyq"
-path="res://.godot/imported/text_score.png-76d731a3e9e6632bc441146c80a55de1.ctex"
+uid="uid://bfpuuw5s88sdk"
+path="res://.godot/imported/player_walk_1.png-301b0bfd59defcb4fe64ee04a2a83336.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://game_over/text_score.png"
-dest_files=["res://.godot/imported/text_score.png-76d731a3e9e6632bc441146c80a55de1.ctex"]
+source_file="res://player/player_walk_1.png"
+dest_files=["res://.godot/imported/player_walk_1.png-301b0bfd59defcb4fe64ee04a2a83336.ctex"]
 
 [params]
 

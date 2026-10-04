@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://w0qtyiqrhfh3"
-path="res://.godot/imported/set4_background.png-e65d817476e57b7dc3eb3b032dc29bb8.ctex"
+uid="uid://cik871jv5cbf"
+path="res://.godot/imported/game_over_text.png-32dfd0e7d4c7fed6e5c83bb0841df8ad.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://game_over/set4_background.png"
-dest_files=["res://.godot/imported/set4_background.png-e65d817476e57b7dc3eb3b032dc29bb8.ctex"]
+source_file="res://game_over/game_over_text.png"
+dest_files=["res://.godot/imported/game_over_text.png-32dfd0e7d4c7fed6e5c83bb0841df8ad.ctex"]
 
 [params]
 

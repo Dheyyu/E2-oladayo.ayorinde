@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://4q6cujumcy6j"
-path="res://.godot/imported/playerRed_stand.png-0abf16f45422a1154e222aec82a3981a.ctex"
+uid="uid://b8bi7rsbuqkfg"
+path="res://.godot/imported/tiles_background.png-c70aee6e1e4356ce2aeb9dad6fda92cd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://player/playerRed_stand.png"
-dest_files=["res://.godot/imported/playerRed_stand.png-0abf16f45422a1154e222aec82a3981a.ctex"]
+source_file="res://world/tiles_background.png"
+dest_files=["res://.godot/imported/tiles_background.png-c70aee6e1e4356ce2aeb9dad6fda92cd.ctex"]
 
 [params]
 

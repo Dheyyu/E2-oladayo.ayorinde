@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cik871jv5cbf"
-path="res://.godot/imported/text_gameover.png-0a2b177c6a6d2ec9545b01f94874d322.ctex"
+uid="uid://b6chxavgo8tn8"
+path="res://.godot/imported/tile_ground_pattern.png-dcdc8beecfe48a020ee4d27c3e6bfd8d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://game_over/text_gameover.png"
-dest_files=["res://.godot/imported/text_gameover.png-0a2b177c6a6d2ec9545b01f94874d322.ctex"]
+source_file="res://world/tile_ground_pattern.png"
+dest_files=["res://.godot/imported/tile_ground_pattern.png-dcdc8beecfe48a020ee4d27c3e6bfd8d.ctex"]
 
 [params]
 

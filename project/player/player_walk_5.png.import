@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cyf7e0bc0dhpw"
-path="res://.godot/imported/redJewel.png-b890e56b8630567ea292ab581dece9df.ctex"
+uid="uid://texslee34737"
+path="res://.godot/imported/player_walk_5.png-9217f77382a8d4e21e3e36c559732cee.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://gem/redJewel.png"
-dest_files=["res://.godot/imported/redJewel.png-b890e56b8630567ea292ab581dece9df.ctex"]
+source_file="res://player/player_walk_5.png"
+dest_files=["res://.godot/imported/player_walk_5.png-9217f77382a8d4e21e3e36c559732cee.ctex"]
 
 [params]
 

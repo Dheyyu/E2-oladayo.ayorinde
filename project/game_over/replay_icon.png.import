@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b6chxavgo8tn8"
-path="res://.godot/imported/tileBrown_18.png-ca2387a0a9c63e3e983743835cede210.ctex"
+uid="uid://gllus6ponkll"
+path="res://.godot/imported/replay_icon.png-a3ff0ceb468b844fdb6a9fa85b466ac8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://world/tileBrown_18.png"
-dest_files=["res://.godot/imported/tileBrown_18.png-ca2387a0a9c63e3e983743835cede210.ctex"]
+source_file="res://game_over/replay_icon.png"
+dest_files=["res://.godot/imported/replay_icon.png-a3ff0ceb468b844fdb6a9fa85b466ac8.ctex"]
 
 [params]
 

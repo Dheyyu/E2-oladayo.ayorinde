@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dyj0dm2mku8f"
-path="res://.godot/imported/enemyFloating_4.png-c08d4b127fab483202b3994f6f772cd5.ctex"
+uid="uid://w0qtyiqrhfh3"
+path="res://.godot/imported/background.png-46a85e04d61c081075a4784210eaca64.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://alien/enemyFloating_4.png"
-dest_files=["res://.godot/imported/enemyFloating_4.png-c08d4b127fab483202b3994f6f772cd5.ctex"]
+source_file="res://game_over/background.png"
+dest_files=["res://.godot/imported/background.png-46a85e04d61c081075a4784210eaca64.ctex"]
 
 [params]
 

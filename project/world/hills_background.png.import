@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dy25b65mkf0nw"
-path="res://.godot/imported/arrow_basic_e_small.png-1a9be0a35a433f67f850f7b2802e8633.ctex"
+uid="uid://dyjfqnpej4sa2"
+path="res://.godot/imported/hills_background.png-9499ead0e1958c9a11aa7179bea15aeb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://main_menu/arrow_basic_e_small.png"
-dest_files=["res://.godot/imported/arrow_basic_e_small.png-1a9be0a35a433f67f850f7b2802e8633.ctex"]
+source_file="res://world/hills_background.png"
+dest_files=["res://.godot/imported/hills_background.png-9499ead0e1958c9a11aa7179bea15aeb.ctex"]
 
 [params]
 

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cp7g3175dudpy"]
 
 [ext_resource type="Script" uid="uid://juew4lgp3smj" path="res://gem/gem.gd" id="1_x8ywi"]
-[ext_resource type="Texture2D" uid="uid://cyf7e0bc0dhpw" path="res://gem/redJewel.png" id="2_x8ywi"]
+[ext_resource type="Texture2D" uid="uid://cyf7e0bc0dhpw" path="res://gem/gem.png" id="2_x8ywi"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_w81ou"]
 radius = 17.029387
