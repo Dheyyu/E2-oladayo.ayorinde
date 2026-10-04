@@ -2,10 +2,11 @@ extends CharacterBody2D
 
 const SPEED := 300.0
 const JUMP_VELOCITY := -600.0
-const SHAKE_DURATION := 0.6
-const SHAKE_STRENGTH := 15.0
+const SHAKE_DURATION := 0.5
+const SHAKE_STRENGTH := 10.0
 
 var _is_dead := false
+var _was_on_floor := false
 
 @onready var _sprite := $AnimatedSprite2D
 @onready var _jump_sound := $JumpSound
@@ -22,6 +23,7 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed("jump") and is_on_floor():
 		velocity.y = JUMP_VELOCITY
 		_jump_sound.play()
+		_sprite.scale = Vector2(0.6, 1.4)
 	var direction := Input.get_axis("move_left", "move_right")
 	if direction == 0.0:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
@@ -35,6 +37,10 @@ func _physics_process(delta: float) -> void:
 		_sprite.flip_h = false
 	position.x = clamp(position.x, 0, 1152)
 	move_and_slide()
+	if is_on_floor() and not _was_on_floor:
+		_sprite.scale = Vector2(1.4, 0.6)
+	_sprite.scale = _sprite.scale.lerp(Vector2.ONE, 0.2)
+	_was_on_floor = is_on_floor()
 
 
 func die(is_final: bool = false) -> void:
@@ -47,6 +53,7 @@ func die(is_final: bool = false) -> void:
 		return
 	position = Vector2(150, 270)
 	velocity = Vector2.ZERO
+	_sprite.scale = Vector2.ONE
 	_is_dead = false
 
 
