@@ -16,7 +16,7 @@ Stories complete: **4 / 4**.
 
 | User story | Done | How I checked |
 | ---------- | ---- | ------------- |
-| Juicy gameplay experience | Done | Added screen shake on player death, inspired by Juice It or Lose It. The camera offsets randomly for 0.6 seconds at strength 15 to give impact to taking damage. |
+| Juicy gameplay experience | Done | Added screen shake on player death. The camera offsets randomly for 0.5 seconds to give impact to taking damage. Also added squash and stretch on jump and landin. The sprite stretches tall on jump and squishes wide on landing, then springs back. Both effects make the gameplay feel more responsive and satisfying.  |
 | Thematic visual assets, sound effects, music, and fonts | Done | Desert-themed Kenney assets throughout. Sound effects play on jump, gem collect, and player death. Background music loops during gameplay. Kenney Future font used on all UI. |
 | HUD provides real-time information | Done | HUD displays score, time remaining, and lives count, all updating in real time during gameplay. |
 

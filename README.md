@@ -22,6 +22,10 @@ Spikes and floating aliens act as hazards; touching either kills the player.
 The player has 3 lives shown in the HUD. Losing all lives or running out of time ends the game.
 The final score is shown on the game over screen.
 
+## Juice
+
+Screen shake on player death and squash and stretch on jump and landing, inspired by [Juice It or Lose It](https://www.youtube.com/watch?v=Fy0aCDmgnxg).
+
 ## Third-Party Assets
 
 - Tiles and platforms from [Kenney's Abstract Platformer](https://kenney.nl/assets/abstract-platformer), licensed under [Creative Commons CC0](https://creativecommons.org/publicdomain/zero/1.0/).
