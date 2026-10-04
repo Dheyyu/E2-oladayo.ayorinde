@@ -10,3 +10,14 @@
 | Custom mechanic beyond run and jump | Done | Timed gem collection with hazards: gems spawn randomly at set intervals across platforms. Spikes and floating aliens kill the player. Player has 3 lives shown in HUD. Losing all lives or running out of time ends the game. Final score shown on game over screen. |
 
 Stories complete: **4 / 4**.
+
+
+## Increment 2
+
+| User story | Done | How I checked |
+| ---------- | ---- | ------------- |
+| Juicy gameplay experience | Done | Added screen shake on player death, inspired by Juice It or Lose It. The camera offsets randomly for 0.6 seconds at strength 15 to give impact to taking damage. |
+| Thematic visual assets, sound effects, music, and fonts | Done | Desert-themed Kenney assets throughout. Sound effects play on jump, gem collect, and player death. Background music loops during gameplay. Kenney Future font used on all UI. |
+| HUD provides real-time information | Done | HUD displays score, time remaining, and lives count, all updating in real time during gameplay. |
+
+Stories complete: **3 / 3**.
