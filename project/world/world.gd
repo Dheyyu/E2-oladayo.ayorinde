@@ -5,6 +5,15 @@ const ALIEN_SCENE := preload("res://alien/alien.tscn")
 const GAME_DURATION := 45.0
 const SPAWN_INTERVAL := 2.0
 const LIVES := 3
+const GEM_SPAWN_POSITIONS: Array[Vector2] = [
+	Vector2(150, 270),
+	Vector2(300, 270),
+	Vector2(512, 160),
+	Vector2(650, 160),
+	Vector2(950, 215),
+	Vector2(1050, 160),
+	Vector2(200, 150),
+]
 
 signal score_changed
 signal time_changed
@@ -35,17 +44,8 @@ func _process(delta: float) -> void:
 
 
 func _spawn_gem() -> void:
-	var spawn_positions: Array[Vector2] = [
-		Vector2(150, 270),
-		Vector2(300, 270),
-		Vector2(512, 160),
-		Vector2(650, 160),
-		Vector2(950, 215),
-		Vector2(1050, 160),
-		Vector2(200, 150),
-	]
 	var gem: Node2D = GEM_SCENE.instantiate()
-	gem.position = spawn_positions[randi() % spawn_positions.size()]
+	gem.position = GEM_SPAWN_POSITIONS[randi() % GEM_SPAWN_POSITIONS.size()]
 	gem.collected.connect(_on_gem_collected)
 	add_child(gem)
 
@@ -53,7 +53,7 @@ func _spawn_gem() -> void:
 func _spawn_alien() -> void:
 	var alien: Node2D = ALIEN_SCENE.instantiate()
 	alien.position = Vector2(400, 200)
-	alien.body_hit.connect(_on_alien_body_hit)
+	alien.body_hit.connect(_lose_life)
 	add_child(alien)
 
 
@@ -61,10 +61,6 @@ func _on_gem_collected() -> void:
 	score += 1
 	score_changed.emit()
 	$Player.play_gem_collect_sound()
-
-
-func _on_alien_body_hit() -> void:
-	_lose_life()
 
 
 func _on_spikes_body_entered(body: Node2D) -> void:
