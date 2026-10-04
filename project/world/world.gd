@@ -60,6 +60,7 @@ func _spawn_alien() -> void:
 func _on_gem_collected() -> void:
 	score += 1
 	score_changed.emit()
+	$Player.play_gem_collect_sound()
 
 
 func _on_alien_body_hit() -> void:
@@ -75,6 +76,8 @@ func _lose_life() -> void:
 	lives -= 1
 	lives_changed.emit()
 	if lives <= 0:
+		$Player.die(true)
+		await get_tree().create_timer(1.0).timeout
 		_end_game()
 	else:
 		$Player.die()
