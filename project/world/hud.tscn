@@ -1,16 +1,20 @@
 [gd_scene format=3 uid="uid://fouf71sr1doj"]
 
 [ext_resource type="Script" uid="uid://c5hswot8jw7gl" path="res://world/hud.gd" id="1_oerii"]
+[ext_resource type="FontFile" uid="uid://cjewd1usjxpw1" path="res://main_menu/Kenney_Future.ttf" id="2_ve3w8"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_mad0u"]
+font = ExtResource("2_ve3w8")
 font_size = 24
 font_color = Color(0.21960784, 0.14117648, 0.14901961, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_oerii"]
+font = ExtResource("2_ve3w8")
 font_size = 24
 font_color = Color(0.21960784, 0.14117648, 0.14901961, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_ve3w8"]
+font = ExtResource("2_ve3w8")
 font_size = 24
 font_color = Color(0.21960784, 0.14117648, 0.14901961, 1)
 
@@ -43,7 +47,7 @@ vertical_alignment = 1
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
-text = "Score: 0"
+text = "Score:"
 label_settings = SubResource("LabelSettings_oerii")
 horizontal_alignment = 1
 vertical_alignment = 1

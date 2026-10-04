@@ -6,8 +6,10 @@
 [ext_resource type="Texture2D" uid="uid://w0qtyiqrhfh3" path="res://game_over/background.png" id="2_otqin"]
 [ext_resource type="Texture2D" uid="uid://b8bi7rsbuqkfg" path="res://world/tiles_background.png" id="3_8daw5"]
 [ext_resource type="Texture2D" uid="uid://gllus6ponkll" path="res://game_over/replay_icon.png" id="4_otqin"]
+[ext_resource type="FontFile" uid="uid://cjewd1usjxpw1" path="res://main_menu/Kenney_Future.ttf" id="6_urcv1"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_w81ou"]
+font = ExtResource("6_urcv1")
 font_size = 64
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w81ou"]
