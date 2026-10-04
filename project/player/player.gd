@@ -18,12 +18,28 @@ var _was_on_floor := false
 func _physics_process(delta: float) -> void:
 	if _is_dead:
 		return
+	_apply_gravity(delta)
+	_handle_jump()
+	_handle_movement()
+	position.x = clamp(position.x, 0, 1152)
+	move_and_slide()
+	_update_squash_stretch()
+	_was_on_floor = is_on_floor()
+
+
+func _apply_gravity(delta: float) -> void:
 	if not is_on_floor():
 		velocity += get_gravity() * delta
+
+
+func _handle_jump() -> void:
 	if Input.is_action_just_pressed("jump") and is_on_floor():
 		velocity.y = JUMP_VELOCITY
 		_jump_sound.play()
 		_sprite.scale = Vector2(0.6, 1.4)
+
+
+func _handle_movement() -> void:
 	var direction := Input.get_axis("move_left", "move_right")
 	if direction == 0.0:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
@@ -35,12 +51,12 @@ func _physics_process(delta: float) -> void:
 		_sprite.flip_h = true
 	elif direction > 0:
 		_sprite.flip_h = false
-	position.x = clamp(position.x, 0, 1152)
-	move_and_slide()
+
+
+func _update_squash_stretch() -> void:
 	if is_on_floor() and not _was_on_floor:
 		_sprite.scale = Vector2(1.4, 0.6)
 	_sprite.scale = _sprite.scale.lerp(Vector2.ONE, 0.2)
-	_was_on_floor = is_on_floor()
 
 
 func die(is_final: bool = false) -> void:
@@ -51,6 +67,10 @@ func die(is_final: bool = false) -> void:
 	await get_tree().create_timer(1.0).timeout
 	if is_final:
 		return
+	_respawn()
+
+
+func _respawn() -> void:
 	position = Vector2(150, 270)
 	velocity = Vector2.ZERO
 	_sprite.scale = Vector2.ONE
