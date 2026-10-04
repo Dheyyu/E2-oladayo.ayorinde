@@ -2,6 +2,8 @@ extends CharacterBody2D
 
 const SPEED := 300.0
 const JUMP_VELOCITY := -600.0
+const SHAKE_DURATION := 0.6
+const SHAKE_STRENGTH := 15.0
 
 var _is_dead := false
 
@@ -9,6 +11,7 @@ var _is_dead := false
 @onready var _jump_sound := $JumpSound
 @onready var _gem_collect_sound := $GemCollectSound
 @onready var _death_sound := $DeathSound
+@onready var _camera := $Camera2D
 
 
 func _physics_process(delta: float) -> void:
@@ -38,6 +41,7 @@ func die(is_final: bool = false) -> void:
 	_is_dead = true
 	_death_sound.play()
 	_sprite.play("dead")
+	_shake_camera()
 	await get_tree().create_timer(1.0).timeout
 	if is_final:
 		return
@@ -48,3 +52,16 @@ func die(is_final: bool = false) -> void:
 
 func play_gem_collect_sound() -> void:
 	_gem_collect_sound.play()
+
+
+func _shake_camera() -> void:
+	var timer := 0.0
+	while timer < SHAKE_DURATION:
+		var offset := Vector2(
+			randf_range(-SHAKE_STRENGTH, SHAKE_STRENGTH),
+			randf_range(-SHAKE_STRENGTH, SHAKE_STRENGTH)
+		)
+		_camera.offset = offset
+		await get_tree().process_frame
+		timer += get_process_delta_time()
+	_camera.offset = Vector2.ZERO
