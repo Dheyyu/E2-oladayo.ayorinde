@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://b6chxavgo8tn8" path="res://world/tile_ground_pattern.png" id="6_mad0u"]
 [ext_resource type="PackedScene" uid="uid://fouf71sr1doj" path="res://world/hud.tscn" id="11_ov2xu"]
 [ext_resource type="Texture2D" uid="uid://bjkstq651wn1n" path="res://world/spikes.png" id="12_mad0u"]
+[ext_resource type="AudioStream" uid="uid://0r8sdghfjexc" path="res://world/background_music.ogg" id="13_ocfjn"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dqqhb"]
 texture = ExtResource("2_ai45w")
@@ -126,6 +127,11 @@ texture = ExtResource("12_mad0u")
 position = Vector2(3.0517578e-05, 0.15844727)
 scale = Vector2(1.0194411, 0.9014094)
 shape = SubResource("RectangleShape2D_w81ou")
+
+[node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=855386944]
+stream = ExtResource("13_ocfjn")
+volume_db = -20.0
+autoplay = true
 
 [connection signal="body_entered" from="Spikes" to="." method="_on_spikes_body_entered"]
 [connection signal="body_entered" from="Spikes2" to="." method="_on_spikes_body_entered"]
