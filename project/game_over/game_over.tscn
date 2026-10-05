@@ -7,6 +7,8 @@
 [ext_resource type="Texture2D" uid="uid://b8bi7rsbuqkfg" path="res://world/tiles_background.png" id="3_8daw5"]
 [ext_resource type="Texture2D" uid="uid://gllus6ponkll" path="res://game_over/replay_icon.png" id="4_otqin"]
 [ext_resource type="FontFile" uid="uid://cjewd1usjxpw1" path="res://main_menu/Kenney_Future.ttf" id="6_urcv1"]
+[ext_resource type="AudioStream" uid="uid://dqa17cas3684e" path="res://game_over/game_over_jingle.wav" id="8_rnrvk"]
+[ext_resource type="AudioStream" uid="uid://bmh57dtbyxp0k" path="res://main_menu/button_click.wav" id="9_gmuuj"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_w81ou"]
 font = ExtResource("6_urcv1")
@@ -115,5 +117,12 @@ theme_override_styles/focus = SubResource("StyleBoxEmpty_jggmm")
 icon = ExtResource("4_otqin")
 icon_alignment = 1
 expand_icon = true
+
+[node name="GameOverJingle" type="AudioStreamPlayer" parent="." unique_id=1819441471]
+stream = ExtResource("8_rnrvk")
+autoplay = true
+
+[node name="ButtonClickSound" type="AudioStreamPlayer" parent="." unique_id=1180359876]
+stream = ExtResource("9_gmuuj")
 
 [connection signal="pressed" from="VBoxContainer/PlayAgainButton" to="." method="_on_play_again_button_pressed"]

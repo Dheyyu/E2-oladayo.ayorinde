@@ -5,6 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://b8bi7rsbuqkfg" path="res://world/tiles_background.png" id="2_3shxk"]
 [ext_resource type="Texture2D" uid="uid://dy25b65mkf0nw" path="res://main_menu/play_icon.png" id="3_3shxk"]
 [ext_resource type="FontFile" uid="uid://cjewd1usjxpw1" path="res://main_menu/Kenney_Future.ttf" id="3_bws42"]
+[ext_resource type="AudioStream" uid="uid://0r8sdghfjexc" path="res://world/background_music.ogg" id="6_6tl50"]
+[ext_resource type="AudioStream" uid="uid://bmh57dtbyxp0k" path="res://main_menu/button_click.wav" id="7_t6bnd"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_r4u2a"]
 font = ExtResource("3_bws42")
@@ -122,5 +124,13 @@ layout_mode = 2
 text = "Press Play to Start"
 label_settings = SubResource("LabelSettings_hncm8")
 horizontal_alignment = 1
+
+[node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=621437345]
+stream = ExtResource("6_6tl50")
+volume_db = -10.0
+autoplay = true
+
+[node name="ButtonClickSound" type="AudioStreamPlayer" parent="." unique_id=1729683496]
+stream = ExtResource("7_t6bnd")
 
 [connection signal="pressed" from="VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
