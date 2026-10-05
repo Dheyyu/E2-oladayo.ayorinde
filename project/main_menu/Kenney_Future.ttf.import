@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://cjewd1usjxpw1"
-path="res://.godot/imported/Kenney_Future.ttf-5a6c8adeba79fe0744c111674328bdb2.fontdata"
+path="res://.godot/imported/kenney_future.ttf-1ebef56cf4581f65db8cc93d1ed06955.fontdata"
 
 [deps]
 
-source_file="res://main_menu/Kenney_Future.ttf"
-dest_files=["res://.godot/imported/Kenney_Future.ttf-5a6c8adeba79fe0744c111674328bdb2.fontdata"]
+source_file="res://main_menu/kenney_future.ttf"
+dest_files=["res://.godot/imported/kenney_future.ttf-1ebef56cf4581f65db8cc93d1ed06955.fontdata"]
 
 [params]
 
