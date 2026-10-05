@@ -32,4 +32,4 @@ Screen shake on player death, squash and stretch on jump and landing, and gem po
 - Player character sprites from [Kenney's Platformer Pack Redux](https://kenney.nl/assets/platformer-pack-redux), licensed under [Creative Commons CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 - Play button icons and Kenney Future font from [Kenney's UI Pack](https://kenney.nl/assets/ui-pack), licensed under [Creative Commons CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 - Sound effects from [Kenney's Digital Audio](https://kenney.nl/assets/digital-audio), licensed under [Creative Commons CC0](https://creativecommons.org/publicdomain/zero/1.0/).
-- Background music from [Kenney's Music Jingles](https://kenney.nl/assets/music-jingles), licensed under [Creative Commons CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+- Music and jingles from [Kenney's Music Jingles](https://kenney.nl/assets/music-jingles), licensed under [Creative Commons CC0](https://creativecommons.org/publicdomain/zero/1.0/).
